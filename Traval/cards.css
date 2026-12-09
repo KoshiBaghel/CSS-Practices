@@ -19,7 +19,7 @@ p{
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 2em;
+    gap: 4em 6em;
 }
 .place-card{
     width: 420px;
