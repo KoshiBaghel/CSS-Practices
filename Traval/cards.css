@@ -19,10 +19,10 @@ p{
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 4em 6em;
+    gap: 3em 5em;
 }
 .place-card{
-    width: 420px;
+    width: 450px;
     border-radius: 20px;
     border: 1px solid gray;
     box-shadow : 0 4px 8px rgba(0,0,0,0.2);
@@ -35,7 +35,7 @@ p{
 }
 img{
     width: 100%;
-    height: 220px;
+    height: 300px;
     object-fit: cover;
     display: block;
     border-radius: 20px 20px 0 0; 
@@ -53,12 +53,27 @@ img:hover{
     color: gray;
     margin-top: 10px;
 }
-.content p {
-    line-height: 1.6;
+.content p{
+    line-height: 1.5;
+}
+.viewBtn{
+    margin-top: 10px;
+    padding: 10px;
+    margin-left: 40px;
+    border: 2px solid rgb(88, 88, 203);
+    border-radius: 10px;
+    width: 80%;
+    color: rgb(9, 9, 243);
+    font-size: 16px;
+    background-color: rgb(233, 234, 239);
+}
+.viewBtn:hover{
+    color: azure;
+    background-color: blue;
 }
 @media screen and (max-width: 900px) {
     .place-card{
-        width: calc(50% - 20px);
+        width: calc(80% - 20px);
     }
 }
 @media screen and (max-width: 450px) {
