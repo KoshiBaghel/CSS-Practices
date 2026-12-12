@@ -3,14 +3,6 @@
     padding: 0;
     box-sizing: border-box;
 }
-.header{
-    text-align: center;
-    margin: 40px;
-}
-.header p{
-    color: rgb(68, 66, 66);
-    margin-top: 10px;
-}
 .places{
     display: flex;
     justify-content: center;
@@ -68,7 +60,7 @@
     background-color: blue;
 }
 .package{
-    padding: 60px 8%;
+    padding: 30px 5%;
     background-color: #f5f8fa;
 }
 .package_heading{
