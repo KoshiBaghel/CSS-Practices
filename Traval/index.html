@@ -6,25 +6,26 @@
     <title>Travel Explorer</title>
     <link rel="stylesheet" type="text/css" href="cards.css">
     <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-    <section class="hero">
+    <section class="hero" id="Home">
         <nav class="navbar">
             <div class="logo">
                 <h1>Travel Explorer</h1> 
             </div>           
-            <a href="#">Home</a>
-            <a href="#">Destinations</a>
-            <a href="#">Packages</a>
-            <a href="#">About Us</a>
-            <a href="#">Contact</a>
+            <a href="#Home">Home</a>
+            <a href="#Destination">Destinations</a>
+            <a href="#Package">Packages</a>
+            <a href="#About Us">About Us</a>
+            <a href="#Contact">Contact</a>
         </nav>
         
         <h2>Explore The <span>World</span></h2>
         <p>Discover amazing places and make your journey unforgettable.</p>
-        <button>Explore Destinations</button>
+        <a href="#Destination" class="button">Explore Destinations</a>
     </section>
-    <section class="destination">
+    <section class="destination" id="Destination">
         <div class="header">
             <h1>Explore Destinations</h1>
             <p>Discover amazing places, create unforgettable memories</p>
@@ -86,7 +87,7 @@
             </div>
         </div>
     </section>
-    <section class="package">
+    <section class="package" id="Package">
         <div class="package_heading">
             <h2>Our Tour Packages</h2>
             <p>Choose your perfect holiday package</p>
@@ -118,7 +119,7 @@
             </div>
         </div>
     </section>
-    <section class="about_us">
+    <section class="about_us" id="About Us">
         <div class="about_image">
             <img src="images/about.jpg" alt="Beautiful travel destination">
         </div>
@@ -126,14 +127,14 @@
             <span>ABOUT TRAVEL EXPLORER</span>
             <h2>Discover The World With Us</h2>
             <p>Travel Explorer is your perfect partner for discovering beautiful destinations around the world.
-             We help travelers explore amazing places, plan memorable trips and enjoy wonderful travel experiences.</p>
+            We help travelers explore amazing places, plan memorable trips and enjoy wonderful travel experiences.</p>
 
-             <p>From peaceful mountains to beautiful beaches, discover new places and create unforgettable memories with us.</p>
+            <p>From peaceful mountains to beautiful beaches, discover new places and create unforgettable memories with us.</p>
             
-             <a href="#" class="about_btn">Explore Destinations</a>
+            <a href="#Destination" class="about_btn">Explore Destinations</a>
         </div>
     </section>
-    <div class="why_choose">
+    <section class="why_choose">
         <h2>Why Choose Us</h2>
         <p>Why travelers choose Travel Explorer</p>
         <div class="choose_container">
@@ -155,5 +156,85 @@
             </div>
         </div>
     </section>
+    <section class="contact_hero" id="Contact">
+        <div class="hero_content">
+            <h1>Contact Us</h1>
+            <p>We'd Love To Hear From You</p>
+            <span>Let's make your next journey unforgettable!</span>
+        </div>
+    </section>
+    <section class="contact_section">
+        <div class="contact_heading">
+            <h2>Get In Touch</h2>
+            <p>Have a question or planning your next trip? Contact us anytime.</p>
+        </div>
+        <div class="contact_container">
+            <div class="contact_info">
+                <h2>Let's Talk</h2>
+                <p>We are here to help you plan your perfect travel experience.</p>
+                <div class="info_item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h3>Our Location</h3>
+                        <p>New Delhi , India</p>
+                        <p>(For demo purposes only)</p>
+                    </div>
+                </div>
+                <div class="info_item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h3>Email Us</h3>
+                        <p>info@travelexplorer.com</p>
+                        <p>(Example Email)</p>
+                    </div>
+                </div>
+                <div class="info_item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h3>Call Us</h3>
+                        <p>+91 98765 43210</p>
+                        <p>(Example Number)</p>
+                    </div>
+                </div>
+                <div class="info_item">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <h3>Working Hours</h3>
+                        <p>Monday - Saturday</p>
+                        <p>8:00 AM - 10:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact_form">
+                <h2>Send Us A Message</h2>
+                <form>
+                    <div class="input_group">
+                        <label>Your Name</label>
+                        <input type="text" placeholder="Enter your name" required>
+                    </div>
+                    <div class="input_group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="input_group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="Enter subject" required>
+                    </div>
+                    <div class="input_group">
+                        <label>Your Message</label>
+                        <textarea rows="5" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit">Send Message
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <h2>Travel Explorer</h2>
+        <p>Explore the world, discover new experiences.</p>
+        <p class="copyright">© 2026 Travel Explorer. All Rights Reserved.</p>
+    </footer>
 </body>
 </html>
