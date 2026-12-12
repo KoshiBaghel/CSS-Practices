@@ -72,20 +72,19 @@ body{
     line-height: 1.5;
     max-width: 550px;
 }
-.hero button{
+.button{
     margin-left: 15%;
-    margin-top: 20px;
+    display: inline-block;
     padding: 20px 40px;
-    border: none;
     border-radius: 40px;
     background-color: #ffc107;
     color: black;
-    font-size: 20px;
     font-weight: bold;
-    cursor: pointer;
+    font-size: 20px;
     transition: 0.3s;
+    text-decoration: none;
 }
-.hero button:hover{
+.button:hover{
     background-color: #ffdd02;
     transform: translateY(-3px);
 }
@@ -103,15 +102,15 @@ body{
     margin-bottom: 12px;
 }
 .header p{
-    font-size: 18px;
-    color: #555;
+    color: rgb(68, 66, 66);
+    margin-top: 10px;
 }
 .about_us{
     display: flex;
     align-items: center;
     gap: 50px;
     padding: 50px 5%;
-    background: #f0f7ff;
+    background-color: #f0f7ff;
 }
 .about_image{
     flex: 1;
@@ -144,21 +143,21 @@ body{
 }
 .about_btn{
     display: inline-block;
-    background: #1674bd;
+    background-color: #1674bd;
     color: white;
     text-decoration: none;
     padding: 13px 25px;
     border-radius: 8px;
     transition: 0.3s;
 }
-.about-btn:hover{
-    background: #0b477d;
+.about_btn:hover{
+    background-color: #0b477d;
     transform: translateY(-3px);
 }
 .why_choose{
-    padding: 20px 8%;
+    padding: 10px 8%;
     text-align: center;
-    background: #f0f7ff;
+    background-color: #f0f7ff;
 }
 .why_choose h2{
     font-size: 30px;
@@ -174,9 +173,10 @@ body{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
+    margin-bottom: 40px;
 }
 .choose_card{
-    background: #ffffff;
+    background-color: #ffffff;
     padding: 35px 20px;
     border-radius: 15px;
     box-shadow: 0 5px 20px rgba(30, 100, 170, 0.10);
@@ -197,21 +197,181 @@ body{
     color: #010a18;
     font-size: 15px;
 }
-
-@media (max-width: 768px){
+.contact_hero{
+    height: 350px;
+    background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600')
+    center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.hero_content h1{
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+.hero_content p{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.hero_content span{
+    font-size: 15px;
+}
+.contact_section{
+    background-color: #f0f7ff;
+    padding: 40px 8%;
+}
+.contact_heading{
+    text-align: center;
+    margin-bottom: 45px;
+}
+.contact_heading h2{
+    font-size: 35px;
+    color: #123c69;
+    margin-bottom: 12px;
+}
+.contact_heading p{
+    color: #313030;
+}
+.contact_container{
+    text-align: center;
+    display: flex;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+.contact_info{
+    width: 35%;
+    padding: 50px 35px;
+    background-color: #087f8c;
+    color: white;
+}
+.contact_info h2{
+    font-size: 30px;
+    margin-bottom: 15px;
+    color:#021223;
+}
+.contact_info > p{
+    color: #e0f4f5;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+.info_item{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.info_item i{
+    font-size: 25px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.info_item h3{
+    font-size: 18px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+.info_item p{
+    font-size: 15px;
+    color: #e0f4f5;
+    margin-left: 10px;
+}
+.contact_form{
+    width: 60%;
+    padding: 40px;
+}
+.contact_form h2{
+    font-size: 30px;
+    color: #222;
+    margin-bottom: 30px;
+}
+.input_group{
+    margin-bottom: 25px;
+}
+.input_group label{
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    margin-left: 10px;
+    margin-bottom: 9px;
+    color: #444;
+    text-align: left;
+}
+.input_group input,
+.input_group textarea{
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+    background-color: #fafafa;
+    transition: 0.3s;
+}
+.input_group input:focus,
+.input_group textarea:focus{
+    border-color: #087f8c;
+    background-color: white;
+}
+.input_group textarea{
+    resize: vertical;
+}
+.contact_form button{
+    padding: 15px 30px;
+    border: none;
+    border-radius: 7px;
+    background-color: #087f8c;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact_form button:hover{
+    background-color: #065e68;
+    transform: translateY(-3px);
+}
+.contact_form button i{
+    margin-left: 10px;
+}
+footer{
+    background-color: #073b46;
+    text-align: center;
+    color: white;
+    padding: 35px 15px;;
+}
+footer h2{
+    margin-bottom: 10px;
+}
+footer p{
+    color: #d4e5e7;
+    font-size: 14px;
+}
+.copyright {
+    margin-top: 10px;
+}
+@media (min-width: 768px) and (max-width: 1078px){
     .navbar{
         flex-wrap: wrap;
-        gap: 15px;
     }
     .logo h1{
-        font-size: 28px;
+        font-size: 25px;
     }
     .navbar a{
-        font-size: 15px;
+        font-size: 18px;
         padding: 8px;
     }
     .hero h2{
-        margin-top: 100px;
+        margin-top: 130px;
         font-size: 55px;
     }
     .hero h2 span{
@@ -221,28 +381,48 @@ body{
         font-size: 18px;
         margin-right: 15px;
     }
-    .hero button{
+    .button{
+        margin-top: 10px;
         padding: 15px 25px;
         font-size: 16px;
     }
     .about_us{
         flex-direction: column;
-        padding: 50px 6%;
+        padding: 60px 6%;
     }
     .about_image,
     .about_content{
         width: 100%;
     }
     .about_content h2{
-        font-size: 28px;
+        font-size: 30px;
     }
     .choose_container{
         grid-template-columns: 1fr;
     }
     .why_choose h2{
-        font-size: 28px;
+        font-size: 30px;
     }
     .choose_container{
         grid-template-columns: repeat(2, 1fr);
-    }   
+    } 
+    .contact_container{
+        flex-direction: column;
+    }
+    .contact_info,
+    .contact_form{
+        width: 100%;
+    }
+    .contact_hero{
+        height: 100px;
+    }
+    .hero_content h1{
+        font-size: 38px;
+    }
+    .hero_content p{
+        font-size: 18px;
+    }
+    .contact_section{
+        padding: 45px 5%;
+    } 
 }
