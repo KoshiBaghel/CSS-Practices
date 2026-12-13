@@ -4,7 +4,8 @@
     box-sizing: border-box;
 }
 .places{
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     justify-content: center;
     flex-wrap: wrap;
     gap: 3em 5em;
@@ -133,13 +134,25 @@
     background-color: orange;
     border: 2px solid #e67e22;
 }
-@media screen and (max-width: 900px) {
+@media screen and (max-width:900px){ 
+    .places{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
     .place-card{
-        width: calc(80% - 20px);
+        width: calc(100% - 10px);
+    }
+    .package_container{
+        justify-content: center;
+        gap: 50px;
+    }
+    .viewBtn{
+        margin: 10px;
     }
 }
-@media screen and (max-width: 450px) {
-    .place-card{
-        width: 80%;
+@media screen and (max-width:600px){
+    .places{
+        grid-template-columns: 1fr;
     }
 }
+
