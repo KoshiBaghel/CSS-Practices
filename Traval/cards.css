@@ -6,12 +6,10 @@
 .places{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 3em 5em;
+    gap: 30px;
 }
 .place-card{
-    width: 450px;
+    width: 100%;
     border-radius: 20px;
     border: 1px solid gray;
     box-shadow : 0 4px 8px rgba(0,0,0,0.2);
@@ -30,8 +28,8 @@
     border-radius: 20px 20px 0 0; 
     transition: transform 0.3s ease; 
 }
-.place-card img:hover{
-    transform: scale(1.1);
+.place-card:hover img{
+    transform: scale(1.08);
 }
 .content{
     margin: 20px;
@@ -78,13 +76,12 @@
     color: #777;
 }
 .package_container{
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 .package_card{
-    width: 450px;
+    width: 100%;
     background-color: white;
     border-right: 2px solid #f2ac14;
     border-bottom: 5px solid #f2ac14;
@@ -139,12 +136,8 @@
         grid-template-columns: repeat(2, 1fr);
         gap: 20px;
     }
-    .place-card{
-        width: calc(100% - 10px);
-    }
     .package_container{
-        justify-content: center;
-        gap: 50px;
+        grid-template-columns: repeat(2, 1fr);
     }
     .viewBtn{
         margin: 10px;
@@ -152,6 +145,9 @@
 }
 @media screen and (max-width:600px){
     .places{
+        grid-template-columns: 1fr;
+    }
+    .package_container{
         grid-template-columns: 1fr;
     }
 }
