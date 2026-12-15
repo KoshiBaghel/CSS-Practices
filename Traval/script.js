@@ -1,0 +1,24 @@
+let searchInput = document.getElementById("searchInput");
+let searchBtn = document.getElementById("searchBtn");
+let places = document.querySelectorAll(".place-card");
+let noResult = document.getElementById("noResult");
+
+searchBtn.addEventListener("click", function(){
+    let searchValue = searchInput.value.toLowerCase().trim();
+    let found = false;
+        places.forEach(function(place){
+            let destinationName = place.querySelector("h2").textContent.toLowerCase();
+            if (destinationName.includes(searchValue)){
+                place.style.display = "block";
+                found = true;
+            }else{
+                place.style.display = "none";
+            }
+        });
+            if( found === true){
+                noResult.style.display = "none";
+            }else{
+                noResult.style.display = "block";
+            }
+    searchInput.value = "";
+});
