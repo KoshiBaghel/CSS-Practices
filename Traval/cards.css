@@ -8,9 +8,9 @@
     justify-content: center;
     align-items: center;
     gap: 10px;
-    max-width: 550px;
+    max-width: 750px;
     margin: 30px auto 40px;
-    padding: 10px;
+    padding: 15px;
     background-color: white;
     border-radius: 50px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.12);
@@ -35,6 +35,12 @@
 }
 .search_box button:hover{
     background-color: #075b9c;
+}
+#clearBtn{
+    background-color: rgb(242, 83, 104);
+}
+#clearBtn:hover{
+    background-color: rgb(247, 51, 77);
 }
 .places{
     display: grid;
@@ -74,6 +80,7 @@
     margin-top: 10px;
 }
 .content p{
+    margin-top: 8px;
     line-height: 1.5;
 }
 .viewBtn{
