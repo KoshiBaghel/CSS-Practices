@@ -177,6 +177,72 @@
     background-color: orange;
     border: 2px solid #e67e22;
 }
+.destinations_modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    background-color: rgba(0, 0, 0, 0.6);
+    align-items: center;
+    justify-content: center;
+}
+.modal_content{
+    background-color: white;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 15px;
+    padding: 20px;
+    overflow: hidden;
+    box-sizing: border-box;
+    position: relative;
+}
+#closeModal{
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background-color: #e74c3c;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+#closeModal:hover{
+    background-color: #c0392b;
+}
+.modal_content img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.modal_content h2,p{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.info_row{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 2px;
+}
+.info_row strong{
+    color: #3c3b3b;
+}
+.info_row span{
+    color: #160202;
+}
 @media screen and (max-width:900px){ 
     .places{
         grid-template-columns: repeat(2, 1fr);
@@ -195,6 +261,13 @@
     }
     .package_container{
         grid-template-columns: 1fr;
+    }
+    .search_box input{
+        padding: 10px;
+        font-size: 17px;
+    }
+    .search_box button{
+        padding: 12px;
     }
 }
 
