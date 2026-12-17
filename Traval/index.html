@@ -66,7 +66,7 @@
             <div class="place-card">
                 <img src="images/greece.jpg" alt="greece">
                 <div class="content">
-                    <h2>Santorini, Greece</h2>
+                    <h2>Greece</h2>
                     <h4>Blue & White Beauty</h4>
                     <p>Famous for white houses, blue domes and breathtaking sea views.</p>
                     <button class="viewBtn">View Details</button>
@@ -75,7 +75,7 @@
             <div class="place-card">
                 <img src="images/paris.jpg" alt="paris">
                 <div class="content">
-                    <h2>Paris, France</h2>
+                    <h2>France</h2>
                     <h4>City of Romance</h4>
                     <p>Charming streets, iconic architecture and unforgettable city views.</p>
                     <button class="viewBtn">View Details</button>
@@ -244,7 +244,27 @@
         <p>Explore the world, discover new experiences.</p>
         <p class="copyright">© 2026 Travel Explorer. All Rights Reserved.</p>
     </footer>
-
+    <div class="destinations_modal">
+        <div class="modal_content">
+            <button id="closeModal">x</button>
+                <img id="modalImage" src="">
+                <h2 id="modalTitle"></h2>
+                <h4 id="modalLocation"></h4>
+                <p id="modalDescription"></p>
+                <div class="info_row">               
+                    <strong>Best Time:</strong>
+                    <span id="modalTime"><span>
+                </div>
+                <div class="info_row">
+                    <strong>Attractions:</strong>
+                    <span id="modalAttractions"></span>
+                </div>
+                <div class="info_row">
+                    <strong>Estimated Budget:</strong>
+                    <span id="modalBudget"></span>
+                </div>
+        </div>
+    </div>
     <script type="text/javascript" src="script.js"></script>
 </body>
 </html>
