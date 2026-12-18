@@ -107,7 +107,7 @@
                 <p>Duration: 4 Days / 3 Nights</p>
                 <p>Explore the beautiful mountains of Manali and enjoy an unforgettable holiday.</p>
                 <h4>₹ 1,999 / Person</h4>
-                <button>Book Now</button>
+                <button class="bookBtn">Book Now</button>
             </div>
             <div class="package_card">
                 <img src="images/kashmir.jpg" alt="Kashmir Tour">
@@ -115,7 +115,7 @@
                 <p>Duration: 5 Days / 4 Nights</p>
                 <p>Discover the beauty of Kashmir, enjoy peaceful lakes and breathtaking mountains.</p>
                 <h4>₹ 2,999 / Person</h4>
-                <button>Book Now</button>
+                <button class="bookBtn">Book Now</button>
             </div>
             <div class="package_card">
                 <img src="images/kerala.png" alt="Kerala Tour">
@@ -123,7 +123,7 @@
                 <p>Duration: 4 Days / 3 Nights</p>
                 <p>Experience beautiful backwaters,green landscapes and peaceful nature.</p>
                 <h4>₹ 2,999 / Person</h4>
-                <button>Book Now</button>
+                <button class="bookBtn">Book Now</button>
             </div>
         </div>
     </section>
@@ -246,14 +246,14 @@
     </footer>
     <div class="destinations_modal">
         <div class="modal_content">
-            <button id="closeModal">x</button>
+            <button class="closeModal">x</button>
                 <img id="modalImage" src="">
                 <h2 id="modalTitle"></h2>
                 <h4 id="modalLocation"></h4>
                 <p id="modalDescription"></p>
                 <div class="info_row">               
                     <strong>Best Time:</strong>
-                    <span id="modalTime"><span>
+                    <span id="modalTime"></span>
                 </div>
                 <div class="info_row">
                     <strong>Attractions:</strong>
@@ -265,6 +265,42 @@
                 </div>
         </div>
     </div>
+    <div class="booking_modal">
+        <div class="booking_content">
+            <button class="closeModal">x</button>
+
+            <h2>Book Your Trip</h2>
+            <form id="bookingForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <label>Trip Starting Date</label>
+                <input type="date" id="startDate" required>
+                <label>Trip Ending Date</label>
+                <input type="date" id="endDate" required>
+                <input type="number" placeholder="Number of Travelers" required>
+                <button type="submit">Confirm Booking</button>   
+            </form>
+        </div>
+    </div>
+    <div class="confirmation_modal" id="confirmationModal">
+        <div class="confirmation_content">
+
+            <h2>Booking Confirmed!</h2>
+            <p class="paragraph">Your trip details have been submitted successfully.</p>
+                <div class="confirmation_details">
+                    <p>Name: <span id="confirmName"></span></p>
+                    <p>Email: <span id="confirmEmail"></span></p>
+                    <p>Phone: <span id="confirmPhone"></span></p>
+                    <p>Destination: <span id="confirmDestination"></span></p>
+                    <p>Starting Date: <span id="confirmStart"></span></p>
+                    <p>Ending Date: <span id="confirmEnd"></span></p>
+                    <p>Travelers: <span id="confirmTravelers"></span></p>
+                </div>
+            <button id="doneBtn">Done</button>
+        </div>
+    </div>
+
     <script type="text/javascript" src="script.js"></script>
 </body>
 </html>
