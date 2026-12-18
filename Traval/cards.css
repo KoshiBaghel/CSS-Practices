@@ -86,10 +86,10 @@
 .viewBtn{
     margin-top: 10px;
     padding: 10px;
-    margin-left: 40px;
+    margin-left: 0;
     border: 2px solid rgb(88, 88, 203);
     border-radius: 10px;
-    width: 80%;
+    width: 100%;
     color: rgb(9, 9, 243);
     font-size: 16px;
     background-color: rgb(233, 234, 239);
@@ -177,7 +177,8 @@
     background-color: orange;
     border: 2px solid #e67e22;
 }
-.destinations_modal{
+.destinations_modal,
+.booking_modal{
     position: fixed;
     top: 0;
     left: 0;
@@ -188,7 +189,8 @@
     align-items: center;
     justify-content: center;
 }
-.modal_content{
+.modal_content,
+.booking_content{
     background-color: white;
     width: 90%;
     max-width: 600px;
@@ -198,12 +200,12 @@
     box-sizing: border-box;
     position: relative;
 }
-#closeModal{
+.closeModal{
     position: absolute;
-    top: 12px;
-    right: 12px;
-    width: 38px;
-    height: 38px;
+    top: 10px;
+    right: 10px;
+    width: 35px;
+    height: 35px;
     border: none;
     border-radius: 50%;
     background-color: #e74c3c;
@@ -216,7 +218,7 @@
     justify-content: center;
     transition: 0.3s;
 }
-#closeModal:hover{
+.closeModal:hover{
     background-color: #c0392b;
 }
 .modal_content img{
@@ -243,6 +245,77 @@
 .info_row span{
     color: #160202;
 }
+#bookingForm{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.booking_content h2{
+    text-align: center;
+    margin-bottom: 15px;
+}
+#bookingForm input{
+    padding: 12px;
+    border: 1px solid #b7b5b5;
+    border-radius: 10px;
+}
+#bookingForm button{
+    padding: 12px;
+    background-color: #087cc1;
+    color: white;
+    border: 2px solid blue;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.confirmation_modal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1100;
+}
+.confirmation_content{
+    background-color: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 15px;
+    position: relative;
+}
+.confirmation_content h2{
+    color: #087cc1;
+    text-align: center;
+}
+.confirmation_content .paragraph{
+    color: #8b8787f6;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.confirmation_details p{
+    color: #5f5c5c;
+    margin: 15px;
+}
+.confirmation_details span{
+    margin: 5px;
+    color: #160202;
+}
+#doneBtn{
+    width: 80%;
+    padding: 12px;
+    background-color: #087cc1;
+    color: white;
+    border: 2px solid blue;
+    border-radius: 10px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
 @media screen and (max-width:900px){ 
     .places{
         grid-template-columns: repeat(2, 1fr);
@@ -250,9 +323,6 @@
     }
     .package_container{
         grid-template-columns: repeat(2, 1fr);
-    }
-    .viewBtn{
-        margin: 10px;
     }
 }
 @media screen and (max-width:600px){
@@ -262,12 +332,21 @@
     .package_container{
         grid-template-columns: 1fr;
     }
+    .search_box{
+        flex-wrap: wrap;
+        border-radius: 50px;
+    }
     .search_box input{
-        padding: 10px;
-        font-size: 17px;
+        flex-basis: 100%;
     }
     .search_box button{
         padding: 12px;
+        flex: 1;
+    }
+    .modal_content,
+    .booking_content{
+        max-height: 90vh;
+        overflow-y: auto;
     }
 }
 
